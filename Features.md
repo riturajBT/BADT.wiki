@@ -1,12 +1,12 @@
-Features
+# Features
 
-Support for BTDF built MSIs
+# Support for BTDF built MSIs
 https://biztalkbox.wordpress.com/2016/09/21/1-addition-to-badt-support-for-btdf-msi-beta/
 
-Dependency resolve for dependent applications/artifacts
+# Dependency resolve for dependent applications/artifacts
 https://biztalkbox.wordpress.com/2016/08/30/sneek-peek-badt-application-dependency-resolving-cababilities/
 
-Applications (Also included under tools as Application Inspector)
+# Applications (Also included under tools as Application Inspector)
 Expand the applications node to get more insights into your application that would be greatly useful during debugging, checks. Each application is presented with related assemblies and corresponding artifacts.
 Get a view of your map from the tool to quickly verify if the map changes done on dev have been pushed to Production. The tools presents the map XSLT which is easily verifiable.
 Get view on schema and schema properties, definition
@@ -37,6 +37,6 @@ The feature helps resolve multi server gacing of assemblies. Easy and intuitive.
 # Additional features
 Msi Inspector - Gives a quick Msi properties and info
 
-# SSO Affiliate - Helps valid user see the user mapping for SSO Affiliate applications
+## SSO Affiliate - Helps valid user see the user mapping for SSO Affiliate applications
 Services - Manage your multi server services from this tool. List the services on different messaging servers and supports Restart, Start, Stop of services
-# Set Handlers - Changes handlers for ports as selected
+## Set Handlers - Changes handlers for ports as selected
