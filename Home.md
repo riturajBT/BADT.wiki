@@ -2,12 +2,12 @@ Welcome to the BADT wiki!
 
 Installation
 
-Download the zip file and extract the contents. Else download the ziped code. Copy executables and dlls from bin folder to any location
+1. Download the zip file and extract the contents. Else download the ziped code. Copy executables and dlls from bin folder to any location
 
-Copy the extracted folder to any one of your messaging servers
+2. Copy the extracted folder to any one of your messaging servers
 
-Edit the config file for simple key settings
+3. Edit the config file for simple key settings
 
-Run the exe as an Administrator
+4. Run the exe as an Administrator
 
 
