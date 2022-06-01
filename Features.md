@@ -1,10 +1,10 @@
 # Features
 
 # Support for BTDF built MSIs
-https://biztalkbox.wordpress.com/2016/09/21/1-addition-to-badt-support-for-btdf-msi-beta/
+https://c4clouds.wordpress.com/2016/09/21/1-addition-to-badt-support-for-btdf-msi-beta/
 
 # Dependency resolve for dependent applications/artifacts
-https://biztalkbox.wordpress.com/2016/08/30/sneek-peek-badt-application-dependency-resolving-cababilities/
+https://c4clouds.wordpress.com/2016/08/30/sneek-peek-badt-application-dependency-resolving-cababilities/
 
 # Applications (Also included under tools as Application Inspector)
 Expand the applications node to get more insights into your application that would be greatly useful during debugging, checks. Each application is presented with related assemblies and corresponding artifacts.
